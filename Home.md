@@ -13,6 +13,21 @@
 * **Clase Fraction**,  maneja fracciones matemáticas
 * **Clase DecimalCollection**,  maneja una colección de valores decimales de tipo double.
 ## Mejoras del Proyecto
+### Las ampliaciones establecidas son las siguientes:
 
+### Point
+* **Aumentar a una tercera coordenada**
+ 
+### User
+* **login** , este método retornara un String que estara conformado por la inicial del **nombre** concatenado con el **apellido**.
+
+### DecimalCollection
+* Se incluirá el método **menor** que devolvera el elemento menor .
+
+### Fraction
+ Incluir los siguientes métodos:
+* **isPropia** , una fracción es propia si su numerador es menor que el denominador.
+* **isEquivalente** Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
+* **inversaFraction** , devuelve la fracción inversa,donde el numerador original pasa a ser el denominador y el denominador original pasa a ser el numerador.
 
 
