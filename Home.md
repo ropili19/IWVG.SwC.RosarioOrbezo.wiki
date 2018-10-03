@@ -16,7 +16,7 @@
 ### Las ampliaciones establecidas son las siguientes:
 
 ### Point
-* **Aumentar a una tercera coordenada**
+[Issue#1](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/Point)
  
 ### User
 * **login** , este método retornara un String que estara conformado por la inicial del **nombre** concatenado con el **apellido**.
