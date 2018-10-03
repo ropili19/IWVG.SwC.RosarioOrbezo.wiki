@@ -19,7 +19,7 @@
 [Issue#1](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/Point)
  
 ### User
-* **login** , este método retornara un String que estara conformado por la inicial del **nombre** concatenado con el **apellido**.
+[Issue#2](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/User)
 
 ### DecimalCollection
 * Se incluirá el método **menor** que devolvera el elemento menor .
