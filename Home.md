@@ -22,7 +22,7 @@
 [Issue#2](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/User)
 
 ### DecimalCollection
-* Se incluirá el método **menor** que devolvera el elemento menor .
+[Issue#3](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/DecimalCollection)
 
 ### Fraction
  Incluir los siguientes métodos:
