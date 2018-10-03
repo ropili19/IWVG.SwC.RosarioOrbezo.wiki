@@ -25,9 +25,6 @@
 [Issue#3](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/DecimalCollection)
 
 ### Fraction
- Incluir los siguientes métodos:
-* **isPropia** , una fracción es propia si su numerador es menor que el denominador.
-* **isEquivalente** Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
-* **inversaFraction** , devuelve la fracción inversa,donde el numerador original pasa a ser el denominador y el denominador original pasa a ser el numerador.
+[Issue#4,Issue#5 y Issue#6](https://github.com/ropili19/IWVG.SwC.RosarioOrbezo/wiki/Fraction)
 
 
